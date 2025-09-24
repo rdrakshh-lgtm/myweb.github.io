@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+    .menu {
+      width: 80%;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #d62828;
+    }
+    h2 {
+      background: #d62828;
+      color: white;
+      padding: 8px;
+      border-radius: 5px;
+    }
+    h2.green {
+      background: #2a9d8f;
+    }
+    .section {
+      margin-bottom: 20px;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid #ddd;
+    }
+    .item:last-child {
+      border-bottom: none;
+    }
+    .item span {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="menu">
+    <h1>Menu</h1>
+
+    <div class="section">
+      <h2>Snacks</h2>
+      <div class="item"><span>Chicken Popcorn</span> ₹89</div>
+      <div class="item"><span>Chicken Strips (3 pcs)</span> ₹99</div>
+      <div class="item"><span>Chicken Strips (7 pcs)</span> ₹219</div>
+      <div class="item"><span>Chicken Strips (10 pcs)</span> ₹309</div>
+      <div class="item"><span>Chicken Nuggets (8 pcs)</span> ₹119</div>
+      <div class="item"><span>Chicken Nuggets (12 pcs)</span> ₹169</div>
+    </div>
+
+    <div class="section">
+      <h2>Non-Veg Pizza</h2>
+      <div class="item"><span>Chicken Margherita Pizza</span> ₹175</div>
+      <div class="item"><span>Chicken Peri Peri Pizza</span> ₹155</div>
+      <div class="item"><span>Chicken BBQ Pizza</span> ₹155</div>
+      <div class="item"><span>Chicken Italian Pizza</span> ₹175</div>
+      <div class="item"><span>Chicken Tikka Pizza</span> ₹199</div>
+      <div class="item"><span>Al-Baik Special Pizza</span> ₹199</div>
+    </div>
+
+    <div class="section">
+      <h2 class="green">Veg Pizza</h2>
+      <div class="item"><span>Veg Margherita Pizza</span> ₹125</div>
+      <div class="item"><span>Veg Cheese & Corn Pizza</span> ₹125</div>
+      <div class="item"><span>Fresh Farm Pizza</span> ₹125</div>
+      <div class="item"><span>Paneer Pizza</span> ₹125</div>
+    </div>
+  </div>
+</body>
+</html>
